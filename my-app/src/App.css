@@ -1,16 +1,15 @@
 .App
  {
-    border-radius: 25px;
   background-color: #279397;
   text-align: center;
   font-family: Tahoma, Verdana, sans-serif;
-
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
  .container
  {
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  height: 100vh;
  }
