@@ -1,0 +1,17 @@
+.App
+ {
+    border-radius: 25px;
+  background-color: #279397;
+  text-align: center;
+  font-family: Tahoma, Verdana, sans-serif;
+
+}
+
+.div
+{
+  border-radius: 25px;
+  background-color: #73AD21;
+  padding: 20px;
+  width: 200px;
+  height: 150px;
+}
