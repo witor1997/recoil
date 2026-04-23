@@ -1,9 +1,9 @@
 import { useRecoilState } from 'recoil';
 // Verifique se o estado do filtro está definido em '../state/user' ou outro arquivo
-import { filtrotareTarefasState } from '../state/user';
+import { filtroTarefasState } from '../state/user';
 
 function FiltroTarefas() {
-    const [filtro, setFiltro] = useRecoilState(filtrotareTarefasState);
+    const [filtro, setFiltro] = useRecoilState(filtroTarefasState);
 
     return (    
         <div>
