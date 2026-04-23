@@ -30,7 +30,7 @@ function ListaDeTarefas() {
   };
 
   return (
-    <div className="App">
+    <div className="container">
       <input 
         value={input} 
         onChange={(e) => setInput(e.target.value)} 
