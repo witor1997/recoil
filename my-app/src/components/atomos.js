@@ -7,9 +7,9 @@ function filtrotareTarefas() {
 
     return (    
         <div>
-         <button onClick={() => setfiltro('todas')}>Todas</button>
-         <button onClick={() => setfiltro('concluidas')}>Concluídas</button>
-         <button onClick={() => setfiltro('pendentes')}>Pendentes</button>
+         <button onClick={() => setFiltro('todas')}>Todas</button>
+         <button onClick={() => setFiltro('concluidas')}>Concluídas</button>
+         <button onClick={() => setFiltro('pendentes')}>Pendentes</button>
         </div>
     );
 }               
