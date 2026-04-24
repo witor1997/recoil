@@ -1,14 +1,21 @@
 .App
  {
-  background-color: #279397;
+  background-color: #4a8e91;
   text-align: center;
   font-family: Tahoma, Verdana, sans-serif;
 }
 
-.container {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  min-height: 100vh; /* Isso faz a div ocupar a tela toda e centralizar */
+button {
+  background-color: #2481e6;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  margin: 5px;
+  cursor: pointer;
+  border-radius: 5px;
 }
+
+button:hover {
+  opacity: 0.8;
+}
+

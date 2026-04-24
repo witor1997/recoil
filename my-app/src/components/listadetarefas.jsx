@@ -1,10 +1,11 @@
 import React, { useState } from 'react';
-import { useRecoilState } from 'recoil';
-// Importamos o átomo correto do arquivo user.js
-import { todoListState } from '../state/user';
+import { useRecoilState, useRecoilValue } from 'recoil';
+import { todoListState } from '../atoms/todoListAtom';
+import { filteredTodoListState } from '../selectors/filteredTodoListSelector';
 
 function ListaDeTarefas() {
   const [tarefas, setTarefas] = useRecoilState(todoListState);
+  const tarefasFiltradas = useRecoilValue(filteredTodoListState);
   const [input, setInput] = useState('');
 
   const adicionarTarefa = () => {
@@ -38,7 +39,7 @@ function ListaDeTarefas() {
       />
       <button onClick={adicionarTarefa}>Adicionar</button>
       <ul>
-        {tarefas.map((tarefa, index) => (
+        {tarefasFiltradas.map((tarefa) => (
           <li key={tarefa.id}>
             <span
               style={{ textDecoration: tarefa.isComplete ? 'line-through' : 'none' }}
